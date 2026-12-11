@@ -224,3 +224,7 @@ footer {
 @media (prefers-reduced-motion: reduce) {
     * { transition: none !important; }
 }
+
+figure { margin: 18px 0; }
+figure img { display: block; width: 100%; height: auto; border: 2px solid var(--ink); border-radius: 16px; background: var(--white); }
+figcaption { margin-top: 6px; font-size: 14px; color: var(--ink-soft); }
