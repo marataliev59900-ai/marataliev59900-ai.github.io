@@ -10,6 +10,7 @@
   contacts.html  - контакты
   style.css      - общий стиль
   logo.png       - логотип
+  topic1-5.png   - иллюстрации к темам 1-5
   README.txt     - этот файл
   PUBLISH.txt    - документация публикации
 
